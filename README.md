@@ -1,4 +1,4 @@
-# Movie Booking Service
+# Movie Booking Application
 
 This Spring Boot project demonstrates a simple movie theatre booking platform. It covers one read scenario and one write scenario as required:
 
@@ -165,3 +165,4 @@ Total: ~8 weeks for MVP across a small team (2‑3 developers).
 - **Delivery planning**: iterative sprints with story point estimates; velocity tracked and used to forecast releases.
 
 ---
+
